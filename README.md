@@ -2,7 +2,9 @@
 
 > Sizi kim izləmir, kim yeni gəldi, kim getdi — hamısını görün. Sıfır server, sıfır hesab, 100% brauzer daxilində.
 
-**Versiya:** 3.6.5 · **Manifest:** V3 · **Platform:** Chrome Extension
+**[Chrome Web Store-dan quraşdır](https://chromewebstore.google.com/detail/aielpkkbjencbaeihlkcjjkhhjnfjfof)** · **Manifest:** V3 · **Platform:** Chrome Extension
+
+> Bu repoda extension-un tanıtım səhifəsi (`index.html`) və texniki təsviri var. Mənbə kodu burada yerləşdirilməyib.
 
 ---
 
@@ -116,19 +118,15 @@ Bu dəyərlər Ayarlar panelindən dəyişdirilə bilər; defaultlar Instagram-�
 
 ---
 
-## 🚀 Quraşdırma (Developer Mode)
+## 🚀 Quraşdırma
 
-1. Extension fayllarını ZIP şəklində endirin və çıxarın.
-2. Chrome-da `chrome://extensions/` səhifəsini açın.
-3. Sağ yuxarı küncdəki **Developer mode**-u aktivləşdirin.
-4. **Load unpacked** düyməsinə basıb çıxarılmış qovluğu seçin.
-5. `instagram.com`-a keçin, toolbar-dakı SAYN ikonuna basın.
-
-> Chrome Web Store versiyası hazırda baxış prosesindədir.
+1. [Chrome Web Store səhifəsini](https://chromewebstore.google.com/detail/aielpkkbjencbaeihlkcjjkhhjnfjfof) açın və **Add to Chrome** düyməsinə basın.
+2. `instagram.com`-a daxil olun.
+3. Toolbar-dakı SAYN ikonuna basıb skanı başladın.
 
 ---
 
-## 🧪 Fayl Strukturu
+## 🧪 Extension-un Fayl Strukturu
 
 ```
 ├── manifest.json        — Manifest V3 konfiqurasiyası
